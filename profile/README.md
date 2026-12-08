@@ -105,20 +105,6 @@ We acknowledge the limitations of our foundation.
 
 We simply refuse to assume that those limitations are permanent.
 
-## 🌐 Kousaka Navigator
-
-Every desktop operating system deserves a capable web browser.
-
-Kousaka Navigator is our independently branded, Goanna-powered web browser built upon the work of the Pale Moon and UXP projects, adapted for our classic Linux environment.
-
-It represents one of our first major steps toward a usable modern application ecosystem on aging Linux systems.
-
-Native GTK2. Classic desktop integration. Modern web compatibility where supported. An unapologetically orange identity.
-
-And, according to certain browser detection websites, apparently Netscape Navigator.
-
-We have elected to consider this a feature.
-
 ## 🔧 Preservation Through Engineering
 
 Software preservation means more to us than collecting old installation discs and archived binaries.
